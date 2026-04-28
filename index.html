@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Pizzaria</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Projeto Pizzaria 🍕</h1>
+    <h2>Monte sua Pizza</h2>
+
+    <div class="form-group">
+      <label for="tamanho">Tamanho:</label>
+      <select id="tamanho">
+        <option value="brotinho">Brotinho</option>
+        <option value="tradicional">Tradicional</option>
+        <option value="grande">Grande</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="borda">Borda:</label>
+      <select id="borda">
+        <option value="tradicional">Tradicional</option>
+        <option value="catupiry">Catupiry</option>
+        <option value="sem">Sem borda</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="sabor">Sabor:</label>
+      <select id="sabor">
+        <option value="calabresa">Calabresa</option>
+        <option value="mussarela">Mussarela</option>
+        <option value="frango">Frango</option>
+      </select>
+    </div>
+
+    <button onclick="criarPizza()">Criar Pizza</button>
+
+    <pre id="resultado">Escolha as opções e clique em Criar Pizza</pre>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
